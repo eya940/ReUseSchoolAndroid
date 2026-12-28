@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F3FA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Détails du produit 💜"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#68427F"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#A98CBD"
+            android:textSize="13sp"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Product information card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_product_card"
+            android:elevation="3dp"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:textColor="#68427F"
+                android:layout_marginBottom="18dp"/>
+
+            <TextView
+                android:id="@+id/tvDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textColor="#65566F"
+                android:background="#F7F3FA"
+                android:padding="15dp"
+                android:layout_marginBottom="18dp"/>
+
+            <TextView
+                android:id="@+id/tvCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:textColor="#493753"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvCondition"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:textColor="#493753"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#76538F"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#76538F"
+                android:padding="10dp"/>
+
+        </LinearLayout>
+
+        <!-- Request button -->
+        <Button
+            android:id="@+id/btnDemander"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="💜 Demander ce produit"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="#76538F"
+            android:textAllCaps="false"
+            android:visibility="gone"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Edit button -->
+        <Button
+            android:id="@+id/btnModifier"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="✏️ Modifier"
+            android:textColor="#76538F"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:backgroundTint="#E9DDF0"
+            android:textAllCaps="false"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Delete button -->
+        <Button
+            android:id="@+id/btnSupprimer"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Supprimer"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:backgroundTint="#A65D80"
+            android:textAllCaps="false"/>
+
+    </LinearLayout>
+</ScrollView>

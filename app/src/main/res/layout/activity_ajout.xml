@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F3FA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ajouter un produit 💜"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#68427F"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Partagez vos fournitures scolaires avec la communauté."
+            android:textSize="14sp"
+            android:textColor="#8D7899"
+            android:layout_marginBottom="22dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_product_card"
+            android:elevation="3dp"
+            android:padding="18dp">
+
+            <EditText
+                android:id="@+id/etTitle"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Titre du produit"
+                android:padding="14dp"
+                android:backgroundTint="#A98CBD"
+                android:textColor="#493753"
+                android:textColorHint="#A394AC"
+                android:singleLine="true"
+                android:layout_marginBottom="14dp"/>
+
+            <EditText
+                android:id="@+id/etDescription"
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:hint="Description du produit"
+                android:gravity="top"
+                android:padding="14dp"
+                android:minLines="3"
+                android:backgroundTint="#A98CBD"
+                android:textColor="#493753"
+                android:textColorHint="#A394AC"
+                android:layout_marginBottom="14dp"/>
+
+            <EditText
+                android:id="@+id/etCategory"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Catégorie"
+                android:padding="14dp"
+                android:backgroundTint="#A98CBD"
+                android:textColor="#493753"
+                android:textColorHint="#A394AC"
+                android:singleLine="true"
+                android:layout_marginBottom="14dp"/>
+
+            <EditText
+                android:id="@+id/etCondition"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="État du produit"
+                android:padding="14dp"
+                android:backgroundTint="#A98CBD"
+                android:textColor="#493753"
+                android:textColorHint="#A394AC"
+                android:singleLine="true"
+                android:layout_marginBottom="14dp"/>
+
+            <EditText
+                android:id="@+id/etType"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Type : don ou echange"
+                android:padding="14dp"
+                android:backgroundTint="#A98CBD"
+                android:textColor="#493753"
+                android:textColorHint="#A394AC"
+                android:singleLine="true"/>
+
+            <!-- Photo du produit -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Photo du produit"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#493753"
+                android:layout_marginTop="22dp"
+                android:layout_marginBottom="10dp"/>
+
+            <ImageView
+                android:id="@+id/imgProduit"
+                android:layout_width="match_parent"
+                android:layout_height="190dp"
+                android:background="#E9DDF0"
+                android:src="@android:drawable/ic_menu_gallery"
+                android:scaleType="centerCrop"
+                android:contentDescription="Photo du produit"/>
+
+            <Button
+                android:id="@+id/btnChoisirPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Choisir une photo"
+                android:textSize="15sp"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:backgroundTint="#76538F"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnAjouter"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="💜 Ajouter le produit"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#76538F"
+            android:textAllCaps="false"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+</ScrollView>

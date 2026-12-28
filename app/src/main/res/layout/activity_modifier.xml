@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F3FA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Modifier le produit 💜"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#68427F"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mettez à jour les informations de votre produit."
+            android:textSize="14sp"
+            android:textColor="#8D7899"
+            android:layout_marginBottom="22dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_product_card"
+            android:elevation="3dp"
+            android:padding="18dp">
+
+            <!-- Image du produit -->
+            <ImageView
+                android:id="@+id/imgProduit"
+                android:layout_width="match_parent"
+                android:layout_height="190dp"
+                android:scaleType="centerCrop"
+                android:src="@android:drawable/ic_menu_gallery"
+                android:background="#E9DDF0"
+                android:contentDescription="Photo du produit"
+                android:layout_marginBottom="12dp"/>
+
+            <Button
+                android:id="@+id/btnChoisirPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="📷 Choisir une nouvelle photo"
+                android:textColor="#76538F"
+                android:textAllCaps="false"
+                android:backgroundTint="#E9DDF0"
+                android:layout_marginBottom="20dp"/>
+
+            <EditText
+                android:id="@+id/etTitle"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Titre du produit"
+                android:padding="14dp"
+                android:backgroundTint="#A98CBD"
+                android:textColor="#493753"
+                android:textColorHint="#A394AC"
+                android:singleLine="true"
+                android:layout_marginBottom="14dp"/>
+
+            <EditText
+                android:id="@+id/etDescription"
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:hint="Description"
+                android:gravity="top"
+                android:padding="14dp"
+                android:backgroundTint="#A98CBD"
+                android:textColor="#493753"
+                android:textColorHint="#A394AC"
+                android:layout_marginBottom="14dp"/>
+
+            <EditText
+                android:id="@+id/etCategory"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Catégorie"
+                android:padding="14dp"
+                android:backgroundTint="#A98CBD"
+                android:textColor="#493753"
+                android:textColorHint="#A394AC"
+                android:singleLine="true"
+                android:layout_marginBottom="14dp"/>
+
+            <EditText
+                android:id="@+id/etCondition"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="État du produit"
+                android:padding="14dp"
+                android:backgroundTint="#A98CBD"
+                android:textColor="#493753"
+                android:textColorHint="#A394AC"
+                android:singleLine="true"
+                android:layout_marginBottom="14dp"/>
+
+            <EditText
+                android:id="@+id/etType"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Type : don ou echange"
+                android:padding="14dp"
+                android:backgroundTint="#A98CBD"
+                android:textColor="#493753"
+                android:textColorHint="#A394AC"
+                android:singleLine="true"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnModifier"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="💜 Enregistrer les modifications"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#76538F"
+            android:textAllCaps="false"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+</ScrollView>

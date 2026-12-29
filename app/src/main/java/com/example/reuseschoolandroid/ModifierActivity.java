@@ -45,7 +45,7 @@ public class ModifierActivity extends AppCompatActivity {
     String ancienneImage = "";
 
     String BASE_URL =
-            "http://10.231.216.113/reuse_school/";
+            "http://10.188.229.13/reuse_school/";
 
     String URL_UPDATE =
             BASE_URL + "update_product.php";

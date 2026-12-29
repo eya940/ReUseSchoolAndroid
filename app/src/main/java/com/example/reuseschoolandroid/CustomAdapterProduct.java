@@ -28,7 +28,7 @@ public class CustomAdapterProduct extends ArrayAdapter<Product> {
             new Handler(Looper.getMainLooper());
 
     private static final String BASE_URL =
-            "http://10.231.216.113/reuse_school/";
+            "http://10.188.229.13/reuse_school/";
 
     public CustomAdapterProduct(Context context,
                                 ArrayList<Product> products) {

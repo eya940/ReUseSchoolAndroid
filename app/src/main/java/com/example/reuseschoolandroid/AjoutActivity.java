@@ -41,7 +41,7 @@ public class AjoutActivity extends AppCompatActivity {
     int USER_ID = 1;
 
     String URL_ADD =
-            "http://10.231.216.113/reuse_school/add_product.php";
+            "http://10.188.229.13/reuse_school/add_product.php";
 
     ActivityResultLauncher<String> galleryLauncher;
 

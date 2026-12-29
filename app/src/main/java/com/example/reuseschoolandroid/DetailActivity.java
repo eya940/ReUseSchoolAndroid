@@ -34,13 +34,13 @@ public class DetailActivity extends AppCompatActivity {
     String role;
 
     String URL_GET =
-            "http://10.231.216.113/reuse_school/get_product.php";
+            "http://10.188.229.13/reuse_school/get_product.php";
 
     String URL_DELETE =
-            "http://10.231.216.113/reuse_school/delete_product.php";
+            "http://10.188.229.13/reuse_school/delete_product.php";
 
     String URL_ADD_REQUEST =
-            "http://10.231.216.113/reuse_school/add_request.php";
+            "http://10.188.229.13/reuse_school/add_request.php";
 
     Product product;
 

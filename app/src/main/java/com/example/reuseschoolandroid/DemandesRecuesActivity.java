@@ -40,10 +40,10 @@ public class DemandesRecuesActivity extends AppCompatActivity {
     String type;
 
     String URL_REQUESTS =
-            "http://10.231.216.113/reuse_school/get_requests.php?user_id=";
+            "http://10.188.229.13/reuse_school/get_requests.php?user_id=";
 
     String URL_UPDATE =
-            "http://10.231.216.113/reuse_school/update_request.php";
+            "http://10.188.229.13/reuse_school/update_request.php";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

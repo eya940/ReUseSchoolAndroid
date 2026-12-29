@@ -38,8 +38,7 @@ public class AfficheActivity extends AppCompatActivity {
     int requesterId = 2;
 
     String URL_PRODUCTS =
-            "http://10.231.216.113/reuse_school/get_products.php";
-    @Override
+            "http://10.188.229.13/reuse_school/get_products.php";    @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_affiche);
